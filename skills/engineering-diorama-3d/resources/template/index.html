@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" href="data:," />
+  <title>Engineering Diorama 3D Reel (1080x1920)</title>
+  <style>
+    @font-face {
+      font-family: 'PoppinsExtraBold';
+      src: url('/fonts/Poppins-ExtraBold.ttf') format('truetype');
+      font-weight: 800;
+      font-style: normal;
+      font-display: block;
+    }
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 1080px;
+      height: 1920px;
+      overflow: hidden;
+      background: #C5C7CC;
+    }
+    #webglCanvas {
+      display: none;
+    }
+    #cv {
+      display: block;
+      width: 1080px;
+      height: 1920px;
+    }
+    .font-preload {
+      position: absolute;
+      left: -9999px;
+      font-family: 'PoppinsExtraBold', sans-serif;
+      font-weight: 800;
+      font-size: 96px;
+    }
+  </style>
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "/three/build/three.module.js",
+        "three/addons/": "/three/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div class="font-preload">ENGINEERING DIORAMA 3D</div>
+  <canvas id="webglCanvas" width="1080" height="1920"></canvas>
+  <canvas id="cv" width="1080" height="1920"></canvas>
+  <script src="/lib/sound.js"></script>
+  <script src="/src/sound_score.js"></script>
+  <script type="module" src="/src/scenes.js"></script>
+</body>
+</html>

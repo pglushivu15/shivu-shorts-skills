@@ -1,0 +1,46 @@
+{
+ "id": "sample-spirit",
+ "name": "???",
+ "about": "SAMPLE. The one who answers from the well. Keep the name ??? until the story reveals her.",
+ "caption": "#ff9ec4",
+ "status": "preset",
+ "face": {
+  "age": 0.35,
+  "width": 0.88,
+  "length": 1.12,
+  "female": 1,
+  "nose": 0.8,
+  "cheek": 1.15,
+  "hollow": 1.15,
+  "chin": 0.85,
+  "lips": 1,
+  "dead": 0.9,
+  "soft_mouth": 1
+ },
+ "look": {
+  "skin": "#a3aaa9",
+  "eyes": "ghost",
+  "cracks": 0.5
+ },
+ "brows": {
+  "density": 0.3
+ },
+ "hair": {
+  "type": "parted",
+  "color": "#0e0c0f"
+ },
+ "headwear": {
+  "type": "pallu",
+  "color": "#2f3b57",
+  "accent": "#9aa6b4"
+ },
+ "shawl": {
+  "type": "none"
+ },
+ "body": {
+  "type": "sari",
+  "color": "#2f3b57",
+  "accent": "#9aa6b4",
+  "build": "natural"
+ }
+}

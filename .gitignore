@@ -1,0 +1,22 @@
+# Dependencies & virtual environments
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Secrets & local environment
+.env
+.env.*
+!.env.example
+
+# Rendered media & caches
+.cache/
+.pytest_cache/
+.mypy_cache/
+skills/why-it-works-shorts/out/
+skills/directing-stickman-videos/assets/
+
+# OS files
+.DS_Store
+Thumbs.db

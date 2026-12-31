@@ -1,0 +1,633 @@
+{
+ "id": "sample-kuan",
+ "title": "कुएँ का जवाब",
+ "file_name": "Kuen Ka Jawab",
+ "part": "कुएँ का जवाब",
+ "language": "hi",
+ "narrator_color": "#fff6e8",
+ "max_seconds": 60,
+ "tail": 1.3,
+ "end": {
+  "q": "सुबह घर\nकौन लौटा?",
+  "sub": "कमेंट में बताओ",
+  "hold": 2.8
+ },
+ "lines": [
+  {
+   "voice": "[whispers] कुएँ ने मुझे मेरे नाम से पुकारा... मेरी ही आवाज़ में।",
+   "text": "कुएँ ने मुझे मेरे नाम से पुकारा... मेरी ही आवाज़ में।",
+   "shots": [
+    {
+     "set": "kuan",
+     "light": "moon",
+     "share": 0.5,
+     "actors": [
+      {
+       "id": "sample-postman",
+       "at": [
+        -1.2,
+        -5.2
+       ],
+       "face": 150,
+       "pose": "idle",
+       "mood": "scared"
+      }
+     ],
+     "cam": {
+      "on": [
+       0.2,
+       6.8,
+       -7.5
+      ],
+      "size": 21,
+      "angle": [
+       14,
+       6
+      ],
+      "move": "push",
+      "world": true
+     },
+     "fx": [
+      "mist"
+     ],
+     "sfx": [
+      "pulley"
+     ],
+     "ownShadow": true
+    },
+    {
+     "set": "kuan",
+     "light": "moon",
+     "share": 0.5,
+     "actors": [
+      {
+       "id": "sample-postman",
+       "at": [
+        -1.2,
+        -5.2
+       ],
+       "face": 20,
+       "pose": "idle",
+       "mood": "terror",
+       "look": [
+        0.4,
+        -0.1
+       ]
+      }
+     ],
+     "cam": {
+      "on": "sample-postman",
+      "size": "close",
+      "angle": "left",
+      "move": "push"
+     },
+     "sfx": [
+      "gasp"
+     ],
+     "ownShadow": true
+    }
+   ]
+  },
+  {
+   "voice": "काकी ने मेरा हाथ रोक लिया... [whispers] \"जवाब मत देना।\"",
+   "parts": [
+    {
+     "who": "narrator",
+     "text": "काकी ने मेरा हाथ रोक लिया..."
+    },
+    {
+     "who": "sample-old-woman",
+     "text": "“जवाब मत देना।”"
+    }
+   ],
+   "shots": [
+    {
+     "set": "lane",
+     "light": "diya",
+     "actors": [
+      {
+       "id": "sample-postman",
+       "at": [
+        -1.25,
+        0
+       ],
+       "face": 28,
+       "pose": "idle",
+       "mood": "scared",
+       "look": "sample-old-woman"
+      },
+      {
+       "id": "sample-old-woman",
+       "at": [
+        1.35,
+        -0.2
+       ],
+       "face": -30,
+       "pose": "idle",
+       "mood": "stern",
+       "look": "sample-postman"
+      }
+     ],
+     "cam": {
+      "on": [
+       "sample-postman",
+       "sample-old-woman"
+      ],
+      "size": 6.6,
+      "angle": [
+       4,
+       0
+      ],
+      "move": "push",
+      "world": true
+     },
+     "ownShadow": true
+    }
+   ]
+  },
+  {
+   "voice": "[whispers] \"वो नाम नहीं पूछता... जगह माँगता है।\"",
+   "parts": [
+    {
+     "who": "sample-old-woman",
+     "text": "“वो नाम नहीं पूछता... जगह माँगता है।”"
+    }
+   ],
+   "shots": [
+    {
+     "set": "lane",
+     "light": "diya",
+     "actors": [
+      {
+       "id": "sample-old-woman",
+       "at": [
+        0,
+        0
+       ],
+       "face": -8,
+       "pose": "idle",
+       "mood": "stern"
+      }
+     ],
+     "cam": {
+      "on": "sample-old-woman",
+      "size": "close",
+      "angle": "front",
+      "move": "creep"
+     },
+     "ownShadow": true
+    }
+   ]
+  },
+  {
+   "voice": "उस रात आवाज़ फिर आई... \"केशव... बाहर आ।\"",
+   "parts": [
+    {
+     "who": "narrator",
+     "text": "उस रात आवाज़ फिर आई..."
+    },
+    {
+     "who": "sample-spirit",
+     "text": "“केशव... बाहर आ।”"
+    }
+   ],
+   "shots": [
+    {
+     "set": "room",
+     "light": "diya",
+     "share": 0.55,
+     "actors": [
+      {
+       "id": "sample-postman",
+       "at": [
+        0,
+        0
+       ],
+       "face": 10,
+       "pose": "sit",
+       "mood": "calm",
+       "look": [
+        0.3,
+        0.1
+       ]
+      }
+     ],
+     "cam": {
+      "on": "sample-postman",
+      "size": "medium",
+      "angle": "left",
+      "move": "push"
+     },
+     "ownShadow": true
+    },
+    {
+     "set": "room",
+     "light": "diya",
+     "share": 0.45,
+     "fx": [
+      "flicker"
+     ],
+     "actors": [
+      {
+       "id": "sample-postman",
+       "at": [
+        0,
+        0
+       ],
+       "face": 0,
+       "pose": "sit",
+       "mood": "scared",
+       "look": [
+        [
+         0,
+         0.5,
+         0.1,
+         0.5
+        ],
+        0
+       ]
+      }
+     ],
+     "cam": {
+      "on": "sample-postman",
+      "size": "close",
+      "angle": "front",
+      "move": "creep"
+     },
+     "sfx": [
+      "whispers"
+     ],
+     "ownShadow": true
+    }
+   ]
+  },
+  {
+   "voice": "पर इस बार... आवाज़ काकी की थी।",
+   "text": "पर इस बार... आवाज़ काकी की थी।",
+   "shots": [
+    {
+     "set": "room",
+     "light": "diya",
+     "actors": [
+      {
+       "id": "sample-postman",
+       "at": [
+        0,
+        0
+       ],
+       "face": 0,
+       "mood": "terror",
+       "pose": "idle"
+      }
+     ],
+     "cam": {
+      "on": "sample-postman",
+      "size": "extreme",
+      "move": "push"
+     },
+     "sfx": [
+      {
+       "name": "heartbeat",
+       "words": true
+      }
+     ],
+     "ownShadow": true,
+     "capY": 0.88
+    }
+   ]
+  },
+  {
+   "voice": "[breathless] मैं दौड़कर कुएँ तक पहुँचा।",
+   "text": "मैं दौड़कर कुएँ तक पहुँचा।",
+   "shots": [
+    {
+     "set": "lane",
+     "light": "moon",
+     "actors": [
+      {
+       "id": "sample-postman",
+       "at": [
+        0,
+        -14
+       ],
+       "to": [
+        0,
+        10
+       ],
+       "pose": "panic",
+       "mood": "panic"
+      }
+     ],
+     "cam": {
+      "on": "sample-postman",
+      "size": 15,
+      "angle": [
+       16,
+       3
+      ],
+      "move": "still",
+      "world": true,
+      "shake": 0.4
+     },
+     "fx": [
+      "mist"
+     ],
+     "sfx": [
+      "run"
+     ],
+     "ownShadow": true
+    }
+   ]
+  },
+  {
+   "voice": "[whispers] वहाँ कोई नहीं था।",
+   "text": "वहाँ कोई नहीं था।",
+   "shots": [
+    {
+     "set": "kuan",
+     "light": "moon",
+     "silence": true,
+     "actors": [
+      {
+       "id": "sample-postman",
+       "at": [
+        -1.4,
+        -5
+       ],
+       "face": 165,
+       "pose": "idle",
+       "mood": "scared"
+      }
+     ],
+     "cam": {
+      "on": [
+       1,
+       5.5,
+       -8
+      ],
+      "size": 22,
+      "angle": [
+       -12,
+       10
+      ],
+      "move": "pull",
+      "world": true
+     },
+     "fx": [
+      "mist",
+      "cold"
+     ],
+     "ownShadow": true
+    }
+   ],
+   "hold": 0.6
+  },
+  {
+   "voice": "[shaky] मैंने डरते हुए पूछा... \"कौन?\"",
+   "parts": [
+    {
+     "who": "narrator",
+     "text": "मैंने डरते हुए पूछा..."
+    },
+    {
+     "who": "sample-postman",
+     "text": "“कौन?”"
+    }
+   ],
+   "shots": [
+    {
+     "set": "kuan",
+     "light": "moon",
+     "actors": [
+      {
+       "id": "sample-postman",
+       "at": [
+        -1.2,
+        -5.2
+       ],
+       "face": 25,
+       "pose": "idle",
+       "mood": "scared",
+       "look": [
+        0.4,
+        -0.3
+       ]
+      }
+     ],
+     "cam": {
+      "on": "sample-postman",
+      "size": "close",
+      "angle": "right",
+      "move": "push"
+     },
+     "ownShadow": true
+    }
+   ]
+  },
+  {
+   "voice": "[creepy] पीछे से जवाब आया... \"अब तू नीचे... मैं ऊपर।\"",
+   "parts": [
+    {
+     "who": "narrator",
+     "text": "पीछे से जवाब आया..."
+    },
+    {
+     "who": "sample-spirit",
+     "text": "“अब तू नीचे... मैं ऊपर।”"
+    }
+   ],
+   "shots": [
+    {
+     "set": "kuan",
+     "light": "ghost",
+     "share": 0.45,
+     "actors": [
+      {
+       "id": "sample-postman",
+       "at": [
+        -1.4,
+        -3.6
+       ],
+       "face": 0,
+       "pose": "idle",
+       "mood": "terror",
+       "look": [
+        0.5,
+        0
+       ]
+      },
+      {
+       "id": "sample-spirit",
+       "at": [
+        4.5,
+        -8
+       ],
+       "to": [
+        0.5,
+        -4.4
+       ],
+       "ease": "snap",
+       "float": 0.4,
+       "pose": "idle",
+       "mood": "dead"
+      }
+     ],
+     "cam": {
+      "on": "sample-postman",
+      "size": 6,
+      "angle": "front",
+      "move": "push",
+      "right": 0.55
+     },
+     "fx": [
+      "cold"
+     ],
+     "sfx": [
+      "anklets"
+     ],
+     "ownShadow": true
+    },
+    {
+     "set": "kuan",
+     "light": "ghost",
+     "share": 0.55,
+     "actors": [
+      {
+       "id": "sample-spirit",
+       "at": [
+        -1,
+        -4
+       ],
+       "face": 0,
+       "pose": "reach",
+       "mood": "dead",
+       "tilt": [
+        0,
+        14,
+        0.2,
+        0.9
+       ]
+      }
+     ],
+     "cam": {
+      "on": "sample-spirit",
+      "size": "close",
+      "angle": "front",
+      "move": "crash"
+     },
+     "fx": [
+      "cold",
+      "red-edges"
+     ],
+     "sfx": [
+      {
+       "name": "scare",
+       "flash": true
+      }
+     ],
+     "ownShadow": true
+    }
+   ]
+  },
+  {
+   "voice": "सुबह काकी ने केशव को घर आते देखा... वो मुस्कुरा रहा था।",
+   "text": "सुबह काकी ने केशव को घर आते देखा... वो मुस्कुरा रहा था।",
+   "shots": [
+    {
+     "set": "lane",
+     "light": "moon",
+     "share": 0.55,
+     "actors": [
+      {
+       "id": "sample-postman",
+       "at": [
+        0,
+        -9
+       ],
+       "to": [
+        0,
+        -3
+       ],
+       "pose": "walk",
+       "mood": "calm",
+       "smile": 0.8,
+       "lamp": 0
+      }
+     ],
+     "cam": {
+      "on": "sample-postman",
+      "size": 13,
+      "angle": "low",
+      "move": "still"
+     },
+     "fx": [
+      "mist"
+     ],
+     "ownShadow": true
+    },
+    {
+     "set": "lane",
+     "light": "moon",
+     "share": 0.45,
+     "actors": [
+      {
+       "id": "sample-postman",
+       "at": [
+        0,
+        0
+       ],
+       "pose": "idle",
+       "mood": "calm",
+       "smile": 1,
+       "lamp": 0,
+       "blink": false
+      }
+     ],
+     "cam": {
+      "on": "sample-postman",
+      "size": "close",
+      "angle": "front",
+      "move": "push"
+     },
+     "ownShadow": true
+    }
+   ]
+  },
+  {
+   "voice": "[whispers] पर मैं तो... अब भी कुएँ के अंदर हूँ।",
+   "text": "पर मैं तो... अब भी कुएँ के अंदर हूँ।",
+   "shots": [
+    {
+     "set": "kuan",
+     "light": "ghost",
+     "actors": [],
+     "cam": {
+      "on": [
+       2.4,
+       4,
+       -9.5
+      ],
+      "size": 9,
+      "angle": [
+       20,
+       34
+      ],
+      "move": "creep",
+      "world": true
+     },
+     "fx": [
+      "cold"
+     ],
+     "sfx": [
+      "swell",
+      {
+       "name": "drop",
+       "at": 1.2
+      }
+     ],
+     "ownShadow": true
+    }
+   ]
+  }
+ ]
+}

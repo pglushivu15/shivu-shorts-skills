@@ -1,0 +1,1 @@
+- Instagram uploads: always publish only to `@betterexplainer` (Instagram Business ID `17841423846450727`, page name `Shivaaaaam`).

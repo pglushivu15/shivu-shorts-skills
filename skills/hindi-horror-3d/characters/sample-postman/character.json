@@ -1,0 +1,58 @@
+{
+ "id": "sample-postman",
+ "name": "केशव",
+ "about": "SAMPLE. Village postman, about 30. Honest and careful.",
+ "caption": "#ffd9a0",
+ "status": "preset",
+ "face": {
+  "age": 0.3,
+  "width": 0.94,
+  "length": 1.03,
+  "nose": 1.2,
+  "cheek": 0.95,
+  "hollow": 0.7,
+  "chin": 1.1,
+  "lips": 0.9,
+  "ears": 1.25,
+  "soft_mouth": 1
+ },
+ "look": {
+  "skin": "#a9764f",
+  "iris": "#3a2616",
+  "freckles": 0.35,
+  "rings": 0.7,
+  "facial_hair": {
+   "moustache": 0.55,
+   "beard": 0,
+   "stubble": 0.6,
+   "color": "#1b1411"
+  }
+ },
+ "brows": {
+  "density": 1,
+  "thick": 1.05,
+  "shape": "arch",
+  "tilt": 0.08
+ },
+ "hair": {
+  "type": "crop",
+  "color": "#1a1310"
+ },
+ "headwear": {
+  "type": "none"
+ },
+ "shawl": {
+  "type": "thin",
+  "color": "#7b3b2c",
+  "accent": "#caa25e",
+  "pattern": "stripes"
+ },
+ "body": {
+  "type": "kurta",
+  "color": "#8a7646",
+  "legs": "#6d5d3b",
+  "collar": true,
+  "build": "natural",
+  "shoes": "#4a2c18"
+ }
+}
